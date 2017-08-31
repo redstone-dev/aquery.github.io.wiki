@@ -1,1 +1,1 @@
-# aQuery ~ Null; not built yet
+(c) @redstone2010. All rights reserved.
