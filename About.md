@@ -10,4 +10,4 @@ aQuery is for *Querying* the two, plus HTML/CSS/JS/Rust can be Queried, just lik
 ***
 # So why aQL?
 ***
-Well, aQL will be started on 
+Well, aQL will be started on [September/1/2017], so **GET READY FOR AQL!!!!**
